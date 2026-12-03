@@ -2,7 +2,7 @@
 copyright:
   years: 2015, 2026
 
-lastupdated: "2026-11-26"
+lastupdated: "2026-12-03"
 
 keywords: release notes, what's new in IBM Cloud, what's new for the platform, what is new, cloud updates, new features, platform release notes
 
@@ -20,8 +20,7 @@ content-type: release-note
 Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, new features, and release notes to maximize your cloud experience.
 {: shortdesc}
 
-## November 2026
-{: #nov-2026}
+
 
 ### 25 November 2026
 {: #overview-nov2526}

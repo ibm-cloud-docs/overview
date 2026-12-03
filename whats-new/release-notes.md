@@ -22,6 +22,9 @@ Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, ne
 
 
 
+## November 2026
+{: #nov-2026}
+
 ### 25 November 2026
 {: #overview-nov2526}
 {: release-note}

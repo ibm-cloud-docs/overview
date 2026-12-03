@@ -2,7 +2,7 @@
 copyright:
   years: 2015, 2026
 
-lastupdated: "2026-11-26"
+lastupdated: "2026-12-03"
 
 keywords: release notes, what's new in IBM Cloud, what's new for the platform, what is new, cloud updates, new features, platform release notes
 
@@ -19,6 +19,16 @@ content-type: release-note
 
 Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, new features, and release notes to maximize your cloud experience.
 {: shortdesc}
+
+## December 2026
+{: #dec-2026}
+
+### 03 December 2026
+{: #overview-dec0326}
+{: release-note}
+
+Migrate an {{site.data.keyword.appid_short}} IdP to the {{site.data.keyword.cloud_notm}} SAML service provider
+:   You can now migrate federated users and settings from an {{site.data.keyword.appid_full_notm}} instance to the {{site.data.keyword.cloud_notm}} SAML service provider (SP). The migration carries over your IdP reference details, user memberships, access groups, IAM access policies, and trusted profile associations. You reconfigure your SAML metadata, advanced settings, and attribute assertion mappings, and users can continue to log in with {{site.data.keyword.appid_short}} while you configure. After you test your configuration, you can finalize the migration. You can roll back the migration until you permanently finalize it. For more information, see [Migrating an {{site.data.keyword.appid_short}} IdP to the {{site.data.keyword.cloud_notm}} SAML SP](/docs/iam?topic=iam-ibm-idp-integration#migrate-appid-saml).
 
 ## November 2026
 {: #nov-2026}

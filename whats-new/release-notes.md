@@ -30,7 +30,7 @@ Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, ne
 Filter by expired user invitations on the Users page
 :   You can now filter the user list by the **Pending - invite expired** status on the **Users** page in the {{site.data.keyword.cloud_notm}} console. 
 
-This filter allows account owners and administrators to quickly identify invited users whose invitations have passed the 30-day expiration period without being accepted. From the filtered list, you can easily select users to resend new invitation emails or cancel pending invitations as needed.
+   This filter allows account owners and administrators to quickly identify invited users whose invitations have passed the 30-day expiration period without being accepted. From the filtered list, you can easily select users to resend new invitation emails or cancel pending invitations as needed.
 
 For more information, see [Canceling or resending pending invitations](/docs/iam?topic=iam-iamuserinv&interface=ui#pending-invitations).
 

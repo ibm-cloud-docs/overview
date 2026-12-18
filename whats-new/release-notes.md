@@ -28,9 +28,7 @@ Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, ne
 {: release-note}
 
 Case Management V2 API adoption
-:   The {{site.data.keyword.cloud_notm}} Support Center [Case Management V1 API](/docs/apis/support-center/case-management) was deprecated in mid-2025. At the end of February 2027, the V1 API endpoint is retired and stops working. After that, calls to the V1 API fail.
-
-:   Before the end of February 2027, adopt the [Case Management V2 API](/docs/apis/support-center/case-management-v2). Update any applications, scripts, or automations that call the V1 API to use the V2 API, and test your case management workflows.
+:   The {{site.data.keyword.cloud_notm}} Support Center [Case Management V1 API](/docs/apis/support-center/case-management) was deprecated in mid-2025. At the end of February 2027, the V1 API endpoint is retired and stops working. After that, calls to the V1 API fail. Before the end of February 2027, adopt the [Case Management V2 API](/docs/apis/support-center/case-management-v2). Update any applications, scripts, or automations that call the V1 API to use the V2 API, and test your case management workflows.
 
 :   If you have questions or aren't sure whether you use the V1 API, [create a support case](/docs/support?topic=support-open-case&interface=ui) and select **{{site.data.keyword.cloud_notm}} Support Center** as the topic.
 

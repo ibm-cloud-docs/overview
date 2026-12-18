@@ -2,7 +2,7 @@
 copyright:
   years: 2015, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-18"
 
 keywords: release notes, what's new in IBM Cloud, what's new for the platform, what is new, cloud updates, new features, platform release notes
 
@@ -23,12 +23,21 @@ Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, ne
 ## December 2026
 {: #dec-2026}
 
+### 18 December 2026
+{: #overview-dec1726}
+{: release-note}
+
+Case Management V2 API adoption
+:   The {{site.data.keyword.cloud_notm}} Support Center [Case Management V1 API](/docs/apis/support-center/case-management) was deprecated in mid-2025. At the end of February 2027, the V1 API endpoint is retired and stops working. After that, calls to the V1 API fail. Before the end of February 2027, adopt the [Case Management V2 API](/docs/apis/support-center/case-management-v2). Update any applications, scripts, or automations that call the V1 API to use the V2 API, and test your case management workflows.
+
+:   If you have questions or aren't sure whether you use the V1 API, [create a support case](/docs/support?topic=support-open-case&interface=ui) and select **{{site.data.keyword.cloud_notm}} Support Center** as the topic.
+
 ### 14 December 2026
 {: #overview-dec1426}
 {: release-note}
 
 Filter by expired user invitations on the Users page
-:   You can now filter the user list by the **Pending - invite expired** status on the **Users** page in the {{site.data.keyword.cloud_notm}} console. This filter allows account owners and administrators to quickly identify invited users whose invitations have passed the 30-day expiration period without being accepted. From the filtered list, you can easily select users to resend new invitation emails or cancel pending invitations as needed.vFor more information, see [Canceling or resending pending invitations](/docs/iam?topic=iam-iamuserinv&interface=ui#pending-invitations).
+:   You can now filter the user list by the **Pending - invite expired** status on the **Users** page in the {{site.data.keyword.cloud_notm}} console. This filter allows account owners and administrators to quickly identify invited users whose invitations have passed the 30-day expiration period without being accepted. From the filtered list, you can easily select users to resend new invitation emails or cancel pending invitations as needed. For more information, see [Canceling or resending pending invitations](/docs/iam?topic=iam-iamuserinv&interface=ui#pending-invitations).
 
 ### 03 December 2026
 {: #overview-dec0326}

@@ -24,7 +24,7 @@ Stay up to date with the latest {{site.data.keyword.cloud}} platform updates, ne
 {: #dec-2026}
 
 ### 18 December 2026
-{: #overview-dec1726}
+{: #overview-dec1826}
 {: release-note}
 
 Case Management V2 API adoption
